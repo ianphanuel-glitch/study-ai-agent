@@ -1,0 +1,20 @@
+﻿{
+  "name": "study-ai-agent",
+  "version": "1.0.0",
+  "description": "Your intelligent study companion - Turn academic overwhelm into clear, achievable daily action",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "keywords": ["study", "education", "productivity", "ai", "student"],
+  "author": "ianphanuel-glitch",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "next": "^14.2.0",
+    "lucide-react": "^0.263.1"
+  }
+}
